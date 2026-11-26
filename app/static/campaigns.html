@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кампании · Keitaro wrapper</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <span class="logo">Keitaro wrapper</span>
+    <nav>
+      <a href="/">Новая кампания</a>
+      <a href="/campaigns" class="current">Кампании</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="row" style="margin-bottom:16px">
+      <h1 style="margin:0">Кампании</h1>
+      <span class="spacer"></span>
+      <input class="input" id="search" placeholder="Поиск по названию или ID" style="max-width:280px">
+    </div>
+    <div class="card" style="padding:8px 12px">
+      <table>
+        <thead><tr><th>ID</th><th>Название</th><th>Alias</th><th>Состояние</th><th>Обновлена</th></tr></thead>
+        <tbody id="rows"><tr><td colspan="5" class="muted">Загрузка…</td></tr></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script type="module" src="/static/js/campaigns.js"></script>
+</body>
+</html>

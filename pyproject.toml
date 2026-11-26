@@ -1,0 +1,9 @@
+[project]
+name = "keitaro-wrapper"
+version = "0.1.0"
+description = "Обёртка над Keitaro Admin API: создание кампаний и редактор офферов"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

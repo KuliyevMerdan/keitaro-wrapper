@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редактор кампании · Keitaro wrapper</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <span class="logo">Keitaro wrapper</span>
+    <nav>
+      <a href="/">Новая кампания</a>
+      <a href="/campaigns" class="current">Кампании</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="row" style="margin-bottom:6px">
+      <a href="/campaigns" class="muted small">← Все кампании</a>
+    </div>
+    <div class="row" style="margin-bottom:16px">
+      <h1 id="title" style="margin:0">Загрузка…</h1>
+      <span class="muted" id="subtitle"></span>
+      <span class="spacer"></span>
+      <button class="btn" id="refresh" type="button">↻ Обновить из Keitaro</button>
+      <a class="btn" id="admin-link" target="_blank" rel="noopener">Открыть в Keitaro ↗</a>
+    </div>
+
+    <p class="muted small" style="margin-top:0">
+      Добавление, удаление и правка долей копятся в черновике потока и уходят в Keitaro кнопкой «Отправить».
+      Закреплённая доля (📌) не меняется при пересчёте, остальное делится поровну.
+    </p>
+
+    <div id="streams"></div>
+
+    <section class="card">
+      <h2 style="margin-bottom:10px">История изменений</h2>
+      <ul class="history small" id="history"><li class="muted">Пока пусто</li></ul>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/editor.js"></script>
+</body>
+</html>

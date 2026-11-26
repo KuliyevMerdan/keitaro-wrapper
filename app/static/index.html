@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новая кампания · Keitaro wrapper</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <span class="logo">Keitaro wrapper</span>
+    <nav>
+      <a href="/" class="current">Новая кампания</a>
+      <a href="/campaigns">Кампании</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Новая кампания</h1>
+
+    <form class="card" id="create-form" novalidate>
+      <div class="form">
+        <label for="name">Название</label>
+        <div>
+          <div class="addon"><span id="prefix">test_</span><input class="input" id="name" name="name" required placeholder="campaign1"></div>
+          <div class="hint">Префикс добавляется сам, если его нет в названии.</div>
+        </div>
+
+        <label for="geo">Гео</label>
+        <div>
+          <input class="input" id="geo" name="geo" required placeholder="MX, AU, RO">
+          <div class="hint">Двухбуквенные коды стран через запятую. Трафик из этих стран уйдёт на <span id="redirect-url">google.com</span>, остальной — на оффер.</div>
+          <div class="chips" id="geo-chips"></div>
+        </div>
+
+        <label>Оффер</label>
+        <div>
+          <div id="offer-picker"></div>
+          <div class="hint">Начните вводить ID или название.</div>
+        </div>
+      </div>
+
+      <details style="margin-top:18px">
+        <summary class="muted">Домен, группа и источник</summary>
+        <div class="form" style="margin-top:14px">
+          <label for="domain">Домен</label>
+          <select id="domain"></select>
+          <label for="group">Группа</label>
+          <select id="group"></select>
+          <label for="source">Источник</label>
+          <select id="source"></select>
+        </div>
+      </details>
+
+      <div class="row" style="margin-top:20px">
+        <button class="btn primary" id="submit" type="submit">Создать</button>
+        <span class="muted small" id="status"></span>
+      </div>
+    </form>
+
+    <div id="result"></div>
+  </main>
+
+  <script type="module" src="/static/js/create.js"></script>
+</body>
+</html>
